@@ -14,4 +14,14 @@ fn main() {
         println!("y in inner scope is {y}");
     }
     println!("y normally is {y}");
+
+    let tup: (i32, f64, u8) = (-300, 5.3, 42);
+    println!("tuple: {tup:?}");
+
+    let (a, b, c) = tup;
+    println!("b is {b}");
+    println!("first one is {}", tup.0);
+
+    let tab: [i32; 5] = [-1, -5, 5, 6, 7];
+    println!("tab is: {:?}", tab);
 }
